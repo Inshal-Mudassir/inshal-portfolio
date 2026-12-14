@@ -1,5 +1,5 @@
 export const socials = [
-  { label: "GitHub", href: "https://github.com/", handle: "Add profile URL" },
+  { label: "GitHub", href: "https://github.com/Inshal-Mudassir", handle: "Inshal-Mudassir" },
   { label: "LinkedIn", href: "https://www.linkedin.com/", handle: "Add profile URL" },
   { label: "Instagram", href: "https://www.instagram.com/", handle: "Add profile URL" },
   { label: "X", href: "https://x.com/", handle: "Add profile URL" },
